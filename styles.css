@@ -695,6 +695,12 @@ section {
     margin-bottom: 1rem;
 }
 
+#projects .skill-card p {
+    color: var(--text-secondary, inherit);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
 .skill-tags {
     display: flex;
     flex-wrap: wrap;
